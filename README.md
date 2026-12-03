@@ -1,6 +1,6 @@
 # Installer et configurer Debian 13 dans une machine virtuelle
 
-**Réalisation R3 · BTS SIO option SISR · H3 Hitema**
+**Réalisation R2 · BTS SIO option SISR · H3 Hitema**
 
 Dans ce projet, je montre pas à pas comment j’ai installé **Debian 13** dans la machine virtuelle créée dans le projet [Creation-VM-Debian13](https://github.com/Lugane14/Creation-VM-Debian13), avec l’installateur graphique de Debian. Pendant l’installation, je configure le système : langue, nom de la machine, comptes, partitionnement du disque avec **LVM**, miroir de paquets, bureau **GNOME** et démarrage avec **GRUB**. Pour chaque étape, il y a la capture d’écran, le réglage choisi et la raison de ce choix.
 
